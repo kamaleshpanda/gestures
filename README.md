@@ -123,12 +123,12 @@ gesture-game-controller/
 
 ## What This Represents
 
-We spend years adapting ourselves to machines — learning controls, buttons, interfaces.
+Gesture-based interaction isn’t new, but building it from scratch gave me a better understanding of how natural human movement can be translated into digital input.
 
-This project explores the opposite idea:  
-what if machines adapted to us?
+This project explores a simple idea:  
+what if interacting with systems felt more natural and intuitive?
 
-It’s a small step toward more natural and human-centered interaction.
+It’s a small step toward more human-centered interaction.
 
 ---
 
